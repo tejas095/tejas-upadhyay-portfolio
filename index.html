@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Tejas Upadhyay — Technical Support Engineer, GIGW & CMS Specialist, IT Systems Analyst, and Web Developer." />
+  <title>Tejas Upadhyay | Technical Support Engineer & Web Developer</title>
+
+  <!-- Unique Google Fonts Pairing: Syne (Display) + Instrument Serif (Editorial Accent) + Plus Jakarta Sans (Body) + JetBrains Mono (Tech/Meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="110" tabindex="0">
+
+  <!-- Preloader Curtain -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-tag font-mono">INIT // PORTFOLIO_V26</span>
+      <div class="preloader-name font-display">TEJAS<span class="text-terracotta">.</span>UPADHYAY</div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <span class="preloader-percent font-mono" id="preloaderPercent">0%</span>
+    </div>
+  </div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scrollProgress"></div>
+  </div>
+
+  <!-- Custom Desktop Cursor Spotlight -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Ambient Background Canvas + Glowing Orbs -->
+  <canvas id="bgNetworkCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+  <!-- Floating Glassmorphic Navigation -->
+  <header class="nav-wrapper fixed-top">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark glass-nav container-xl">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+        <span class="brand-monogram">TU</span>
+        <span class="brand-text d-none d-sm-inline">Tejas<span class="text-lime">.dev</span></span>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-3 text-ivory"></i>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-between" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <button type="button" class="btn btn-sm btn-outline-lime rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#cvSummaryModal">
+            <i class="bi bi-file-earmark-person me-1"></i> Quick CV
+          </button>
+          <a href="#contact" class="btn btn-sm btn-terracotta rounded-pill px-3">
+            Hire Me <i class="bi bi-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+      <div class="container-xl position-relative z-2">
+        <div class="row align-items-center gy-5">
+          <!-- Left Hero Column -->
+          <div class="col-lg-7">
+            <div class="status-pill reveal-hero mb-4">
+              <span class="pulse-dot"></span>
+              <span class="font-mono">TECHNICAL SUPPORT ENGINEER @ SILVERTOUCH / GIL</span>
+            </div>
+
+            <h1 class="hero-title reveal-hero">
+              Crafting Reliable<br />
+              <span class="font-editorial text-terracotta">Digital Systems</span> &amp;<br />
+              Web Experiences<span class="text-lime">.</span>
+            </h1>
+
+            <div class="typewriter-wrap reveal-hero mt-3 mb-4">
+              <span class="font-mono text-seafoam me-2">&gt;_</span>
+              <span id="typewriterText" class="typewriter-text font-mono"></span>
+              <span class="typewriter-cursor">|</span>
+            </div>
+
+            <p class="hero-lead reveal-hero mb-4">
+              I'm <strong class="text-ivory">Tejas Upadhyay</strong> — bridging 7+ years of enterprise IT operations,
+              hospital software ecosystems, GIGW government compliance, CMS platforms, and modern front-end craft
+              with HTML5, CSS3, JavaScript &amp; Bootstrap.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 reveal-hero mb-4">
+              <a href="#experience" class="btn btn-terracotta btn-lg rounded-pill px-4 magnetic-btn">
+                Explore Journey <i class="bi bi-arrow-down-right ms-2"></i>
+              </a>
+              <a href="#projects" class="btn btn-outline-ivory btn-lg rounded-pill px-4 magnetic-btn">
+                View Projects
+              </a>
+            </div>
+
+            <div class="hero-socials d-flex flex-wrap align-items-center gap-3 reveal-hero pt-2">
+              <a href="https://github.com/tejas095" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <i class="bi bi-github"></i> <span>tejas095</span>
+              </a>
+              <a href="https://www.linkedin.com/in/tejas-upadhyay009" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <i class="bi bi-linkedin"></i> <span>tejas-upadhyay009</span>
+              </a>
+              <a href="mailto:tejasupadhyay009@gmail.com" class="social-chip">
+                <i class="bi bi-envelope-at"></i> <span>tejasupadhyay009@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Hero Column: Interactive 3D Telemetry Bento Card -->
+          <div class="col-lg-5">
+            <div class="tilt-card hero-bento-card p-4 p-md-4 reveal-hero" data-tilt>
+              <div class="card-glow"></div>
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="avatar-badge">TU</div>
+                  <div>
+                    <h2 class="h5 mb-0 font-display text-ivory">Tejas Upadhyay</h2>
+                    <span class="font-mono small text-muted-custom">MCA (2020) • BCA (2016)</span>
+                  </div>
+                </div>
+                <span class="badge badge-lime font-mono">ACTIVE</span>
+              </div>
+
+              <!-- Animated Metrics Grid -->
+              <div class="row g-3 mb-4">
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <div class="metric-value font-display text-terracotta">
+                      <span class="counter" data-target="7">0</span>+
+                    </div>
+                    <div class="metric-label">Years IT &amp; Web Exp.</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <div class="metric-value font-display text-lime">
+                      <span class="counter" data-target="5">0</span>+
+                    </div>
+                    <div class="metric-label">Hospital Systems Live</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <div class="metric-value font-display text-seafoam">GIGW</div>
+                    <div class="metric-label">Gov. Web Audits</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <div class="metric-value font-display text-ivory">SQL</div>
+                    <div class="metric-label">&amp; MongoDB Data</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Current Role Terminal Box -->
+              <div class="terminal-box p-3">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <span class="term-dot bg-danger"></span>
+                  <span class="term-dot bg-warning"></span>
+                  <span class="term-dot bg-success"></span>
+                  <span class="font-mono small text-muted-custom ms-2">current_station.json</span>
+                </div>
+                <code class="terminal-code font-mono">
+                  <span class="text-seafoam">org:</span> "SilverTouch / GIL"<br />
+                  <span class="text-seafoam">loc:</span> "Gift City, Gandhinagar"<br />
+                  <span class="text-seafoam">focus:</span> ["Drupal", "GIGW", "Bootstrap"]
+                </code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KINETIC TECH MARQUEE ==================== -->
+    <section class="marquee-band" aria-label="Core Competencies Marquee">
+      <div class="marquee-track">
+        <div class="marquee-content font-display">
+          <span>HTML5</span> <i class="bi bi-asterisk text-terracotta"></i>
+          <span>CSS3</span> <i class="bi bi-asterisk text-lime"></i>
+          <span>JAVASCRIPT</span> <i class="bi bi-asterisk text-seafoam"></i>
+          <span>BOOTSTRAP 5</span> <i class="bi bi-asterisk text-terracotta"></i>
+          <span>SQL &amp; MONGODB</span> <i class="bi bi-asterisk text-lime"></i>
+          <span>DRUPAL CMS</span> <i class="bi bi-asterisk text-seafoam"></i>
+          <span>WORDPRESS</span> <i class="bi bi-asterisk text-terracotta"></i>
+          <span>GIGW COMPLIANCE</span> <i class="bi bi-asterisk text-lime"></i>
+          <span>HIS-HOPS SUPPORT</span> <i class="bi bi-asterisk text-seafoam"></i>
+          <span>CANVA &amp; BRANDING</span> <i class="bi bi-asterisk text-terracotta"></i>
+        </div>
+        <div class="marquee-content font-display" aria-hidden="true">
+          <span>HTML5</span> <i class="bi bi-asterisk text-terracotta"></i>
+          <span>CSS3</span> <i class="bi bi-asterisk text-lime"></i>
+          <span>JAVASCRIPT</span> <i class="bi bi-asterisk text-seafoam"></i>
+          <span>BOOTSTRAP 5</span> <i class="bi bi-asterisk text-terracotta"></i>
+          <span>SQL &amp; MONGODB</span> <i class="bi bi-asterisk text-lime"></i>
+          <span>DRUPAL CMS</span> <i class="bi bi-asterisk text-seafoam"></i>
+          <span>WORDPRESS</span> <i class="bi bi-asterisk text-terracotta"></i>
+          <span>GIGW COMPLIANCE</span> <i class="bi bi-asterisk text-lime"></i>
+          <span>HIS-HOPS SUPPORT</span> <i class="bi bi-asterisk text-seafoam"></i>
+          <span>CANVA &amp; BRANDING</span> <i class="bi bi-asterisk text-terracotta"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT, EDUCATION & HOBBIES (BENTO GRID) ==================== -->
+    <section id="about" class="section-pad">
+      <div class="container-xl">
+        <div class="section-header mb-5 reveal-up">
+          <span class="section-eyebrow font-mono">01 // PROFILE &amp; FOUNDATIONS</span>
+          <h2 class="section-title font-display">
+            Purpose-Driven <span class="font-editorial text-lime">Engineering</span> &amp; Support
+          </h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Objective Bento Card -->
+          <div class="col-lg-7 reveal-up">
+            <div class="bento-card h-100 p-4 p-lg-5">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-box bg-terracotta-soft text-terracotta">
+                  <i class="bi bi-compass"></i>
+                </div>
+                <h3 class="h4 mb-0 font-display">Career Objective</h3>
+              </div>
+              <p class="lead-copy mb-4">
+                Passionate about contributing to the corporate technology sector by bringing a dynamic and versatile
+                portfolio of technical, analytical, and creative skills — serving organizations with ownership,
+                positive attitude, and operational efficiency.
+              </p>
+              <div class="row g-3 pt-2">
+                <div class="col-sm-6">
+                  <div class="mini-highlight">
+                    <i class="bi bi-shield-check text-lime"></i>
+                    <div>
+                      <strong class="d-block text-ivory">Gov-Grade Compliance</strong>
+                      <span class="small text-muted-custom">GIGW accessibility, usability &amp; security checks</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="mini-highlight">
+                    <i class="bi bi-hospital text-terracotta"></i>
+                    <div>
+                      <strong class="d-block text-ivory">Healthcare IT Mastery</strong>
+                      <span class="small text-muted-custom">6.5+ years managing HIS–HOPS &amp; SQL reporting</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobbies & Personal Interests Bento Card -->
+          <div class="col-lg-5 reveal-up" data-delay="120">
+            <div class="bento-card h-100 p-4 p-lg-5 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <div class="icon-box bg-lime-soft text-lime">
+                    <i class="bi bi-stars"></i>
+                  </div>
+                  <h3 class="h4 mb-0 font-display">Beyond The Screen</h3>
+                </div>
+                <p class="text-muted-custom mb-4">
+                  Activities that keep my curiosity sharp and energy balanced outside work:
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="hobby-pill"><i class="bi bi-bicycle"></i> Bike Riding</span>
+                  <span class="hobby-pill"><i class="bi bi-film"></i> Watching Movies</span>
+                  <span class="hobby-pill"><i class="bi bi-signpost-split"></i> Traveling &amp; Trekking</span>
+                  <span class="hobby-pill"><i class="bi bi-people"></i> Social Networking</span>
+                  <span class="hobby-pill"><i class="bi bi-headphones"></i> Music Listening</span>
+                  <span class="hobby-pill"><i class="bi bi-book"></i> Book Reading</span>
+                </div>
+              </div>
+              <div class="mt-4 pt-3 border-top border-subtle d-flex justify-content-between align-items-center font-mono small">
+                <span class="text-muted-custom">BASE LOCATION</span>
+                <span class="text-seafoam"><i class="bi bi-geo-alt-fill me-1"></i>Gujarat, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Card 1: MCA -->
+          <div class="col-md-6 reveal-up" data-delay="150">
+            <div class="bento-card edu-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge badge-terracotta font-mono">2020 • POSTGRADUATE</span>
+                <span class="font-mono small text-lime">CPI: 6.65 | CGPA: 6.65</span>
+              </div>
+              <h3 class="h4 font-display mb-1">Master of Computer Applications (MCA)</h3>
+              <p class="text-ivory mb-1 fw-medium">Gujarat Technological University (GTU)</p>
+              <p class="text-muted-custom small mb-0">
+                <i class="bi bi-building me-1"></i> D.L. Patel Institute of Management &amp; Technology – Himatnagar
+              </p>
+            </div>
+          </div>
+
+          <!-- Education Card 2: BCA -->
+          <div class="col-md-6 reveal-up" data-delay="220">
+            <div class="bento-card edu-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge badge-seafoam font-mono">2016 • UNDERGRADUATE</span>
+                <span class="font-mono small text-lime">SGPA: 8.0 | CGPA: 6.72</span>
+              </div>
+              <h3 class="h4 font-display mb-1">Bachelor of Computer Applications (BCA)</h3>
+              <p class="text-ivory mb-1 fw-medium">Hemachandra North Gujarat University (HNGU)</p>
+              <p class="text-muted-custom small mb-0">
+                <i class="bi bi-building me-1"></i> INSB B.C.A &amp; P.G.D.C.A College – Idar
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS MATRIX SECTION ==================== -->
+    <section id="skills" class="section-pad section-alt">
+      <div class="container-xl">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3 reveal-up">
+          <div>
+            <span class="section-eyebrow font-mono">02 // TECHNICAL &amp; SOFT ARSENAL</span>
+            <h2 class="section-title font-display mb-0">
+              Tools, Stack &amp; <span class="font-editorial text-terracotta">Capabilities</span>
+            </h2>
+          </div>
+
+          <!-- Bootstrap Filter Pills -->
+          <ul class="nav nav-pills skill-filter-pills" id="skillTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" data-skill-filter="all" type="button">All</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-skill-filter="dev" type="button">Development</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-skill-filter="cms" type="button">CMS &amp; Design</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-skill-filter="soft" type="button">Soft Skills</button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="row g-3" id="skillsGrid">
+          <!-- Development Skills -->
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="dev">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-filetype-html skill-icon text-terracotta"></i>
+                <span class="font-mono small text-muted-custom">95%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">HTML5</h3>
+              <p class="small text-muted-custom mb-3">Semantic markup, static pages &amp; accessible structure.</p>
+              <div class="skill-bar"><div class="skill-fill bg-terracotta" data-width="95"></div></div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="dev">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-filetype-css skill-icon text-seafoam"></i>
+                <span class="font-mono small text-muted-custom">92%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">CSS3</h3>
+              <p class="small text-muted-custom mb-3">Responsive layouts, animations &amp; UI consistency.</p>
+              <div class="skill-bar"><div class="skill-fill bg-seafoam" data-width="92"></div></div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="dev">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-bootstrap-fill skill-icon text-lime"></i>
+                <span class="font-mono small text-muted-custom">94%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">Bootstrap</h3>
+              <p class="small text-muted-custom mb-3">Rapid mobile-first grids, components &amp; static portals.</p>
+              <div class="skill-bar"><div class="skill-fill bg-lime" data-width="94"></div></div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="dev">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-filetype-js skill-icon text-terracotta"></i>
+                <span class="font-mono small text-muted-custom">82%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">JavaScript</h3>
+              <p class="small text-muted-custom mb-3">DOM interactivity, validations &amp; dynamic UI flows.</p>
+              <div class="skill-bar"><div class="skill-fill bg-terracotta" data-width="82"></div></div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="dev">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-database-fill skill-icon text-seafoam"></i>
+                <span class="font-mono small text-muted-custom">90%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">SQL</h3>
+              <p class="small text-muted-custom mb-3">Query optimization, MS-SQL/MySQL &amp; enterprise reporting.</p>
+              <div class="skill-bar"><div class="skill-fill bg-seafoam" data-width="90"></div></div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="dev">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-hdd-stack skill-icon text-lime"></i>
+                <span class="font-mono small text-muted-custom">78%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">MongoDB</h3>
+              <p class="small text-muted-custom mb-3">Document-oriented schemas &amp; NoSQL data management.</p>
+              <div class="skill-bar"><div class="skill-fill bg-lime" data-width="78"></div></div>
+            </div>
+          </div>
+
+          <!-- CMS & Creative Skills -->
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="cms">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-wordpress skill-icon text-seafoam"></i>
+                <span class="font-mono small text-muted-custom">90%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">WordPress &amp; Drupal CMS</h3>
+              <p class="small text-muted-custom mb-3">Drupal, WordPress &amp; custom CMS content operations.</p>
+              <div class="skill-bar"><div class="skill-fill bg-seafoam" data-width="90"></div></div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 skill-item reveal-up" data-category="cms">
+            <div class="skill-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <i class="bi bi-palette2 skill-icon text-terracotta"></i>
+                <span class="font-mono small text-muted-custom">88%</span>
+              </div>
+              <h3 class="h5 font-display mb-1">Logo, Banner &amp; Canva</h3>
+              <p class="small text-muted-custom mb-3">Visual banners, logos, web alerts &amp; Online Canva graphics.</p>
+              <div class="skill-bar"><div class="skill-fill bg-terracotta" data-width="88"></div></div>
+            </div>
+          </div>
+
+          <!-- Soft Skills Banner Row -->
+          <div class="col-12 skill-item reveal-up mt-3" data-category="soft">
+            <div class="bento-card p-4">
+              <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                <div>
+                  <span class="font-mono small text-lime d-block mb-1">INTERPERSONAL &amp; OPERATIONAL STRENGTHS</span>
+                  <h3 class="h5 font-display mb-0">Soft Skills</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="soft-chip"><i class="bi bi-clock-history"></i> Time Management</span>
+                  <span class="soft-chip"><i class="bi bi-puzzle"></i> Problem Solving</span>
+                  <span class="soft-chip"><i class="bi bi-arrows-move"></i> Flexibility</span>
+                  <span class="soft-chip"><i class="bi bi-diagram-3"></i> Analytical Thinking</span>
+                  <span class="soft-chip"><i class="bi bi-layers"></i> Multitasking</span>
+                  <span class="soft-chip"><i class="bi bi-wrench-adjustable"></i> Troubleshooting</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE TIMELINE SECTION ==================== -->
+    <section id="experience" class="section-pad">
+      <div class="container-xl">
+        <div class="section-header mb-5 reveal-up">
+          <span class="section-eyebrow font-mono">03 // CAREER TRAJECTORY</span>
+          <h2 class="section-title font-display">
+            Professional <span class="font-editorial text-lime">Experience</span>
+          </h2>
+        </div>
+
+        <div class="timeline-wrapper position-relative" id="timelineWrapper">
+          <!-- Animated Vertical Rail -->
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-rail-fill" id="timelineRailFill"></div>
+          </div>
+
+          <!-- Role 1: SilverTouch Technologies Ltd -->
+          <article class="timeline-entry reveal-up">
+            <div class="timeline-node active-node" aria-hidden="true">
+              <span class="node-ping"></span>
+            </div>
+            <div class="bento-card timeline-card p-4 p-lg-5">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+                <div>
+                  <span class="badge badge-lime font-mono mb-2">MAR 2025 – PRESENT</span>
+                  <h3 class="h3 font-display mb-1">Technical Support Engineer</h3>
+                  <p class="text-terracotta fw-semibold mb-0">
+                    SilverTouch Technologies Ltd
+                    <span class="text-muted-custom fw-normal">(Gujarat Informatics Limited – Gift City, Gandhinagar)</span>
+                  </p>
+                </div>
+                <span class="font-mono small role-tag">GOVT. WEB &amp; CMS</span>
+              </div>
+
+              <ul class="exp-list mb-0">
+                <li>Managed website content updates across <strong>Drupal &amp; custom CMS</strong> platforms including text, images, banners, alerts, tenders, and official notifications.</li>
+                <li>Conducted <strong>GIGW (Guidelines for Indian Government Websites)</strong> compliance checks verifying accessibility, usability, responsive design, security parameters, and content standards.</li>
+                <li>Updated static web pages cleanly using <strong>HTML, CSS, and Bootstrap</strong>.</li>
+                <li>Identified, documented, and resolved technical issues, broken links, UI/UX inconsistencies, and functionality bugs in coordination with development teams.</li>
+                <li>Coordinated directly with government departments and stakeholders to gather requirements, validate content, and ensure timely publishing.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2: Rajasthan Hospitals -->
+          <article class="timeline-entry reveal-up">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="bento-card timeline-card p-4 p-lg-5">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+                <div>
+                  <span class="badge badge-seafoam font-mono mb-2">JULY 2018 – MAR 2025</span>
+                  <h3 class="h3 font-display mb-1">IT Assistant Manager (Software)</h3>
+                  <p class="text-seafoam fw-semibold mb-0">
+                    Rajasthan Hospitals
+                    <span class="text-muted-custom fw-normal">(The Gujarat Research &amp; Medical Institute – Shahibaug, Ahmedabad)</span>
+                  </p>
+                </div>
+                <span class="font-mono small role-tag">HEALTHCARE IT • 6.5+ YRS</span>
+              </div>
+
+              <ul class="exp-list mb-4">
+                <li>Provided end-to-end <strong>Hospital Information System (HIS – HOPS)</strong> software support across hospital departments.</li>
+                <li>Handled incoming user support requests, helped staff troubleshoot issues, and resolved operational bottlenecks rapidly.</li>
+                <li>Tested new software features and developed custom <strong>SQL Queries &amp; Reports</strong> for management insights.</li>
+                <li>Served as a key member of <strong>New Software Implementation</strong> rollouts across the hospital campus:</li>
+              </ul>
+
+              <!-- 5 Implemented Systems Grid -->
+              <div class="implemented-systems p-3 rounded-4">
+                <span class="font-mono small text-lime d-block mb-2">IMPLEMENTED ENTERPRISE MODULES</span>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="sys-pill"><i class="bi bi-check2-circle"></i> Hospital Management Information System</span>
+                  <span class="sys-pill"><i class="bi bi-check2-circle"></i> Queue Management Software</span>
+                  <span class="sys-pill"><i class="bi bi-check2-circle"></i> Human Management Information System</span>
+                  <span class="sys-pill"><i class="bi bi-check2-circle"></i> Canteen Management System</span>
+                  <span class="sys-pill"><i class="bi bi-check2-circle"></i> Assets Management System</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SHOWCASE SECTION ==================== -->
+    <section id="projects" class="section-pad section-alt">
+      <div class="container-xl">
+        <div class="section-header mb-5 reveal-up">
+          <span class="section-eyebrow font-mono">04 // ACADEMIC &amp; ENTERPRISE BUILDS</span>
+          <h2 class="section-title font-display">
+            Featured <span class="font-editorial text-terracotta">Projects</span>
+          </h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1: Web Base Search Engine Portal (Web Helping Hand) -->
+          <div class="col-lg-6 reveal-up">
+            <div class="tilt-card project-card h-100 p-4 p-lg-5 d-flex flex-column justify-content-between" data-tilt>
+              <div class="card-glow"></div>
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-terracotta font-mono">MCA CAPSTONE PROJECT</span>
+                  <span class="font-mono small text-muted-custom">01</span>
+                </div>
+                <h3 class="h3 font-display mb-2">Web Base Search Engine Portal <span class="d-block fs-5 text-lime fw-normal mt-1">(Web Helping Hand)</span></h3>
+                <p class="text-muted-custom mb-4">
+                  A full-stack web platform built to connect users seeking specialized services directly with skilled,
+                  verified, and experienced professionals through structured search and discovery.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Bootstrap</span>
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">WampServer</span>
+                </div>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top border-subtle">
+                <span class="font-mono small text-seafoam">Service Discovery Platform</span>
+                <button type="button" class="btn btn-sm btn-outline-ivory rounded-pill px-3 inspect-project-btn" data-project="whh" data-bs-toggle="modal" data-bs-target="#projectModal">
+                  Inspect Details <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Hospital Management System -->
+          <div class="col-lg-6 reveal-up" data-delay="120">
+            <div class="tilt-card project-card h-100 p-4 p-lg-5 d-flex flex-column justify-content-between" data-tilt>
+              <div class="card-glow"></div>
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-seafoam font-mono">BCA CAPSTONE PROJECT</span>
+                  <span class="font-mono small text-muted-custom">02</span>
+                </div>
+                <h3 class="h3 font-display mb-2">Hospital Management System <span class="d-block fs-5 text-lime fw-normal mt-1">(Clinical Operations Suite)</span></h3>
+                <p class="text-muted-custom mb-4">
+                  An integrated hospital workflow application encompassing OPD, IPD, Investigation, Pharmacy,
+                  and Surgery modules — laying the foundation for 6+ years of real-world healthcare IT expertise.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">.NET Framework 4</span>
+                  <span class="tech-tag">Visual Studio 2010</span>
+                  <span class="tech-tag">MS-SQL 2008</span>
+                  <span class="tech-tag">OPD / IPD</span>
+                  <span class="tech-tag">Pharmacy &amp; Surgery</span>
+                </div>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top border-subtle">
+                <span class="font-mono small text-seafoam">5 Core Clinical Modules</span>
+                <button type="button" class="btn btn-sm btn-outline-ivory rounded-pill px-3 inspect-project-btn" data-project="hms" data-bs-toggle="modal" data-bs-target="#projectModal">
+                  Inspect Details <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section-pad">
+      <div class="container-xl">
+        <div class="bento-card contact-cta-shell p-4 p-lg-5 reveal-up">
+          <div class="row g-5 align-items-center">
+            <!-- Contact Info Column -->
+            <div class="col-lg-5">
+              <span class="section-eyebrow font-mono">05 // LET'S CONNECT</span>
+              <h2 class="section-title font-display mb-3">
+                Ready to Build &amp; <span class="font-editorial text-lime">Support</span> Together
+              </h2>
+              <p class="text-muted-custom mb-4">
+                Open to Technical Support Engineering, CMS/GIGW Governance, IT Systems Management, and Front-End Web roles.
+              </p>
+
+              <div class="d-flex flex-column gap-3">
+                <div class="contact-item">
+                  <div class="icon-box bg-terracotta-soft text-terracotta"><i class="bi bi-telephone-fill"></i></div>
+                  <div class="flex-grow-1">
+                    <span class="font-mono small text-muted-custom d-block">PHONE</span>
+                    <a href="tel:+919409138820" class="text-ivory text-decoration-none fw-semibold">+91 94091 38820</a>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-icon-copy" data-copy="+91 94091 38820" aria-label="Copy phone number" title="Copy phone">
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
+
+                <div class="contact-item">
+                  <div class="icon-box bg-lime-soft text-lime"><i class="bi bi-envelope-fill"></i></div>
+                  <div class="flex-grow-1">
+                    <span class="font-mono small text-muted-custom d-block">EMAIL</span>
+                    <a href="mailto:tejasupadhyay009@gmail.com" class="text-ivory text-decoration-none fw-semibold">tejasupadhyay009@gmail.com</a>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-icon-copy" data-copy="tejasupadhyay009@gmail.com" aria-label="Copy email address" title="Copy email">
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
+
+                <div class="d-flex gap-2 pt-2">
+                  <a href="https://www.linkedin.com/in/tejas-upadhyay009" target="_blank" rel="noopener noreferrer" class="btn btn-outline-ivory rounded-pill px-3">
+                    <i class="bi bi-linkedin me-1"></i> LinkedIn
+                  </a>
+                  <a href="https://github.com/tejas095" target="_blank" rel="noopener noreferrer" class="btn btn-outline-ivory rounded-pill px-3">
+                    <i class="bi bi-github me-1"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Contact Form -->
+            <div class="col-lg-7">
+              <form id="contactForm" class="contact-form p-4 rounded-4 needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="senderName" class="form-label font-mono small text-muted-custom">YOUR NAME</label>
+                    <input type="text" class="form-control custom-input" id="senderName" placeholder="e.g. Aarav Patel" required />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="senderEmail" class="form-label font-mono small text-muted-custom">YOUR EMAIL</label>
+                    <input type="email" class="form-control custom-input" id="senderEmail" placeholder="name@company.com" required />
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="senderSubject" class="form-label font-mono small text-muted-custom">SUBJECT</label>
+                    <input type="text" class="form-control custom-input" id="senderSubject" placeholder="Role Opportunity / Project Inquiry" required />
+                    <div class="invalid-feedback">Please enter a subject.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="senderMessage" class="form-label font-mono small text-muted-custom">MESSAGE</label>
+                    <textarea class="form-control custom-input" id="senderMessage" rows="4" placeholder="Tell me about your team or project..." required></textarea>
+                    <div class="invalid-feedback">Please write a brief message.</div>
+                  </div>
+                  <div class="col-12 d-flex justify-content-between align-items-center flex-wrap gap-2 pt-2">
+                    <span class="font-mono small text-muted-custom"><i class="bi bi-lightning-charge text-lime"></i> Fast response guaranteed</span>
+                    <button type="submit" class="btn btn-terracotta rounded-pill px-4 py-2 magnetic-btn">
+                      Send Message <i class="bi bi-send ms-2"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer-section py-4">
+    <div class="container-xl d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="font-mono small text-muted-custom">
+        &copy; <span id="yearNow"></span> <strong class="text-ivory">Tejas Upadhyay</strong>. Crafted with HTML5, CSS3, JS &amp; Bootstrap 5.
+      </div>
+      <a href="#hero" class="back-to-top font-mono small text-decoration-none">
+        BACK TO TOP <i class="bi bi-arrow-up ms-1"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-subtle">
+          <div>
+            <span id="modalBadge" class="badge badge-terracotta font-mono mb-1">PROJECT</span>
+            <h4 class="modal-title font-display text-ivory" id="projectModalLabel">Project Title</h4>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalSummary" class="text-muted-custom mb-4"></p>
+          <h5 class="h6 font-mono text-lime mb-2">KEY MODULES &amp; HIGHLIGHTS</h5>
+          <ul id="modalHighlights" class="exp-list mb-4"></ul>
+          <h5 class="h6 font-mono text-seafoam mb-2">TECHNOLOGY STACK</h5>
+          <div id="modalStack" class="d-flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== QUICK CV SUMMARY MODAL ==================== -->
+  <div class="modal fade" id="cvSummaryModal" tabindex="-1" aria-labelledby="cvSummaryModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-subtle">
+          <div>
+            <span class="badge badge-lime font-mono mb-1">CURRICULUM VITAE</span>
+            <h4 class="modal-title font-display text-ivory" id="cvSummaryModalLabel">Tejas Upadhyay — Resume Overview</h4>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 bg-surface-alt">
+                <span class="font-mono small text-terracotta d-block">CONTACT</span>
+                <p class="mb-1 small">+91 94091 38820</p>
+                <p class="mb-0 small">tejasupadhyay009@gmail.com</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 bg-surface-alt">
+                <span class="font-mono small text-lime d-block">PROFILES</span>
+                <p class="mb-1 small">LinkedIn: tejas-upadhyay009</p>
+                <p class="mb-0 small">GitHub: tejas095</p>
+              </div>
+            </div>
+          </div>
+          <h5 class="h6 font-mono text-seafoam">EXPERIENCE</h5>
+          <p class="small mb-1"><strong class="text-ivory">SilverTouch Technologies Ltd (GIL – Gift City)</strong> — Technical Support Engineer (Mar 2025 – Present)</p>
+          <p class="small mb-3"><strong class="text-ivory">Rajasthan Hospitals (GRMI – Ahmedabad)</strong> — IT Assistant Manager (Software) (July 2018 – Mar 2025)</p>
+          <h5 class="h6 font-mono text-seafoam">EDUCATION</h5>
+          <p class="small mb-1"><strong class="text-ivory">MCA (2020)</strong> — Gujarat Technological University | CPI/CGPA: 6.65</p>
+          <p class="small mb-3"><strong class="text-ivory">BCA (2016)</strong> — Hemachandra North Gujarat University | SGPA: 8 | CGPA: 6.72</p>
+          <h5 class="h6 font-mono text-seafoam">SKILLS</h5>
+          <p class="small mb-0">HTML, CSS, JavaScript, SQL, MongoDB, WordPress, Drupal, Bootstrap, GIGW Compliance, Logo Creation, Banner Creation, Online Canva.</p>
+        </div>
+        <div class="modal-footer border-subtle">
+          <button type="button" class="btn btn-sm btn-outline-ivory rounded-pill px-3" onclick="window.print()">
+            <i class="bi bi-printer me-1"></i> Print Page
+          </button>
+          <button type="button" class="btn btn-sm btn-terracotta rounded-pill px-3" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3 z-3">
+    <div id="liveToast" class="toast custom-toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body font-mono small" id="toastMessage">Copied to clipboard!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
